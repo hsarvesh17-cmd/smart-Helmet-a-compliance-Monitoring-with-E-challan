@@ -1,0 +1,812 @@
+[Camera] Frame 10: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 20: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 40: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 60: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 80: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 90: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 100: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 110: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 120: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 130: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 150: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 160: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 170: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 180: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 190: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 200: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 12:56:20 - No helmet detected
+[Camera] FINE ISSUED at 12:57:20 - No helmet detected
+[Camera] Frame 10: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 10: frame_state=violation, checking fine (elapsed: 2.5s)
+[Camera] FINE ISSUED at 12:57:28 - No helmet detected
+[Camera] Frame 30: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 40: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 60: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 12:57:42 - No helmet detected
+[Camera] Frame 80: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 90: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 90: frame_state=violation, checking fine (elapsed: 4.6s)
+[Camera] Frame 100: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 110: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 120: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 130: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 150: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 160: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 170: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 170: frame_state=violation, checking fine (elapsed: 40.6s)
+[Camera] FINE ISSUED at 12:58:22 - No helmet detected
+[Camera] FINE ISSUED at 12:58:28 - No helmet detected
+[Camera] Frame 190: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 190: frame_state=violation, checking fine (elapsed: 1.0s)
+[Camera] FINE ISSUED at 12:58:34 - No helmet detected
+[Camera] Frame 240: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 12:58:47 - No helmet detected
+[Camera] FINE ISSUED at 12:58:53 - No helmet detected
+[Camera] Frame 260: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 260: frame_state=violation, checking fine (elapsed: 0.4s)
+[Camera] FINE ISSUED at 12:59:03 - No helmet detected
+[Camera] FINE ISSUED at 12:59:24 - No helmet detected
+[Camera] Frame 360: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 370: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 380: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 390: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 12:59:49 - No helmet detected
+[Camera] Frame 400: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 400: frame_state=violation, checking fine (elapsed: 3.1s)
+[Camera] Frame 410: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:00:00 - No helmet detected
+[Camera] Frame 420: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 420: frame_state=violation, checking fine (elapsed: 0.8s)
+[Camera] Frame 450: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 13:00:16 - No helmet detected
+[Camera] FINE ISSUED at 13:00:36 - No helmet detected
+[Camera] Frame 530: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 530: frame_state=violation, checking fine (elapsed: 4.9s)
+[Camera] FINE ISSUED at 13:00:42 - No helmet detected
+[Camera] Frame 540: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 550: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 560: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 570: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 570: frame_state=violation, checking fine (elapsed: 23.4s)
+[Camera] FINE ISSUED at 13:01:05 - No helmet detected
+[Camera] Frame 580: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 580: frame_state=violation, checking fine (elapsed: 6.7s)
+[Camera] FINE ISSUED at 13:01:12 - No helmet detected
+[Camera] Frame 590: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 600: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 610: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 620: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 630: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 640: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:01:43 - No helmet detected
+[Camera] Frame 650: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 660: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:01:50 - No helmet detected
+[Camera] Frame 670: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:02:04 - No helmet detected
+[Camera] Frame 680: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 680: frame_state=violation, checking fine (elapsed: 0.4s)
+[Camera] Frame 690: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 690: frame_state=violation, checking fine (elapsed: 4.3s)
+[Camera] FINE ISSUED at 13:02:09 - No helmet detected
+[Camera] Frame 700: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 700: frame_state=violation, checking fine (elapsed: 3.1s)
+[Camera] Frame 710: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:02:18 - No helmet detected
+[Camera] Frame 720: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 720: frame_state=violation, checking fine (elapsed: 2.6s)
+[Camera] Frame 730: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 730: frame_state=violation, checking fine (elapsed: 6.7s)
+[Camera] FINE ISSUED at 13:02:24 - No helmet detected
+[Camera] Frame 740: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 740: frame_state=violation, checking fine (elapsed: 4.0s)
+[Camera] FINE ISSUED at 13:02:30 - No helmet detected
+[Camera] Frame 750: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 760: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:02:37 - No helmet detected
+[Camera] Frame 770: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:02:42 - No helmet detected
+[Camera] Frame 780: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 780: frame_state=violation, checking fine (elapsed: 1.7s)
+[Camera] Frame 790: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 790: frame_state=violation, checking fine (elapsed: 5.1s)
+[Camera] FINE ISSUED at 13:02:47 - No helmet detected
+[Camera] Frame 800: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 13:02:52 - No helmet detected
+[Camera] Frame 810: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 810: frame_state=violation, checking fine (elapsed: 1.7s)
+[Camera] Frame 820: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 13:03:10 - No helmet detected
+[Camera] Frame 830: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 830: frame_state=violation, checking fine (elapsed: 2.4s)
+[Camera] FINE ISSUED at 13:03:20 - No helmet detected
+[Camera] Frame 840: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 850: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 850: frame_state=violation, checking fine (elapsed: 15.4s)
+[Camera] FINE ISSUED at 13:03:35 - No helmet detected
+[Camera] FINE ISSUED at 13:03:44 - No helmet detected
+[Camera] Frame 860: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:03:49 - No helmet detected
+[Camera] FINE ISSUED at 13:03:55 - No helmet detected
+[Camera] Frame 870: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:04:05 - No helmet detected
+[Camera] Frame 880: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:04:14 - No helmet detected
+[Camera] FINE ISSUED at 13:04:19 - No helmet detected
+[Camera] Frame 890: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 890: frame_state=violation, checking fine (elapsed: 6.5s)
+[Camera] FINE ISSUED at 13:04:26 - No helmet detected
+[Camera] FINE ISSUED at 13:04:42 - No helmet detected
+[Camera] Frame 920: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 13:05:08 - No helmet detected
+[Camera] FINE ISSUED at 13:05:14 - No helmet detected
+[Camera] Frame 930: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 930: frame_state=violation, checking fine (elapsed: 4.3s)
+[Camera] FINE ISSUED at 13:05:19 - No helmet detected
+[Camera] FINE ISSUED at 13:05:25 - No helmet detected
+[Camera] Frame 940: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:05:37 - No helmet detected
+[Camera] Frame 950: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:05:43 - No helmet detected
+[Camera] FINE ISSUED at 13:05:49 - No helmet detected
+[Camera] Frame 960: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 970: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 13:06:04 - No helmet detected
+[Camera] Frame 980: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 980: frame_state=violation, checking fine (elapsed: 5.2s)
+[Camera] FINE ISSUED at 13:06:09 - No helmet detected
+[Camera] FINE ISSUED at 13:06:15 - No helmet detected
+[Camera] Frame 990: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 990: frame_state=violation, checking fine (elapsed: 4.1s)
+[Camera] FINE ISSUED at 13:06:21 - No helmet detected
+[Camera] FINE ISSUED at 13:06:27 - No helmet detected
+[Camera] Frame 1000: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:06:33 - No helmet detected
+[Camera] Frame 1010: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:06:40 - No helmet detected
+[Camera] Frame 1020: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 1030: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:06:56 - No helmet detected
+[Camera] Frame 1040: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:07:06 - No helmet detected
+[Camera] Frame 1050: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:07:13 - No helmet detected
+[Camera] Frame 1060: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1070: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1080: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1090: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 1090: frame_state=violation, checking fine (elapsed: 33.2s)
+[Camera] FINE ISSUED at 13:07:46 - No helmet detected
+[Camera] Frame 1100: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 1110: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 1110: frame_state=violation, checking fine (elapsed: 18.3s)
+[Camera] FINE ISSUED at 13:08:04 - No helmet detected
+[Camera] Frame 1120: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:08:17 - No helmet detected
+[Camera] Frame 1130: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 1140: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1150: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 13:08:49 - No helmet detected
+[Camera] Frame 1160: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1170: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 1180: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 13:09:35 - No helmet detected
+[Camera] Frame 1190: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1200: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1210: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 1220: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 13:10:07 - No helmet detected
+[Camera] Frame 1230: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 1240: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 1250: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 1270: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 13:13:37 - No helmet detected
+[Camera] FINE ISSUED at 13:13:42 - No helmet detected
+[Camera] FINE ISSUED at 13:13:48 - No helmet detected
+[Camera] Frame 1280: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 1280: frame_state=violation, checking fine (elapsed: 2.0s)
+[Camera] FINE ISSUED at 13:14:02 - No helmet detected
+[Camera] Frame 1290: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 1290: frame_state=violation, checking fine (elapsed: 3.5s)
+[Camera] FINE ISSUED at 13:14:07 - No helmet detected
+[Camera] Frame 1300: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 1300: frame_state=violation, checking fine (elapsed: 2.0s)
+[Camera] FINE ISSUED at 13:14:12 - No helmet detected
+[Camera] Frame 1310: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 1310: frame_state=violation, checking fine (elapsed: 0.8s)
+[Camera] FINE ISSUED at 17:32:19 - No helmet detected
+[Camera] Frame 30: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:32:48 - No helmet detected
+[Camera] FINE ISSUED at 17:33:07 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:05:10 - No helmet detected
+[Camera] Frame 10: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:05:28 - No helmet detected
+[Camera] FINE ISSUED at 18:05:36 - No helmet detected
+[Camera] Frame 20: helmet_count=2, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 18:06:06 - No helmet detected
+[Camera] Frame 30: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 30: frame_state=violation, checking fine (elapsed: 5.7s)
+[Camera] FINE ISSUED at 18:06:11 - No helmet detected
+[Camera] Frame 40: helmet_count=2, non_helmet_count=6, frame_state=safe
+[Camera] FINE ISSUED at 18:06:43 - No helmet detected
+[Camera] Frame 50: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 60: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 70: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 70: frame_state=violation, checking fine (elapsed: 32.1s)
+[Camera] FINE ISSUED at 18:07:15 - No helmet detected
+[Camera] Frame 80: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:07:22 - No helmet detected
+[Camera] FINE ISSUED at 11:06:00 - No helmet detected
+[Camera] FINE ISSUED at 11:06:13 - No helmet detected
+[Camera] FINE ISSUED at 11:06:22 - No helmet detected
+[Camera] Frame 10: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 11:06:47 - No helmet detected
+[Camera] FINE ISSUED at 11:06:53 - No helmet detected
+[Camera] FINE ISSUED at 11:06:59 - No helmet detected
+[Camera] FINE ISSUED at 11:06:59 - No helmet detected
+[Camera] FINE ISSUED at 11:07:21 - No helmet detected
+[Camera] Frame 20: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 20: frame_state=violation, checking fine (elapsed: 25.4s)
+[Camera] FINE ISSUED at 11:07:25 - No helmet detected
+[Camera] FINE ISSUED at 11:07:38 - No helmet detected
+[Camera] FINE ISSUED at 11:07:40 - No helmet detected
+[Camera] FINE ISSUED at 11:07:44 - No helmet detected
+[Camera] Frame 10: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 10: frame_state=violation, checking fine (elapsed: 9.6s)
+[Camera] FINE ISSUED at 11:07:50 - No helmet detected
+[Camera] FINE ISSUED at 11:07:50 - No helmet detected
+[Camera] FINE ISSUED at 11:08:00 - No helmet detected
+[Camera] FINE ISSUED at 11:08:05 - No helmet detected
+[Camera] FINE ISSUED at 11:08:05 - No helmet detected
+[Camera] FINE ISSUED at 11:08:10 - No helmet detected
+[Camera] FINE ISSUED at 11:08:11 - No helmet detected
+[Camera] FINE ISSUED at 11:08:25 - No helmet detected
+[Camera] Frame 30: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 11:08:33 - No helmet detected
+[Camera] FINE ISSUED at 11:08:36 - No helmet detected
+[Camera] FINE ISSUED at 11:08:43 - No helmet detected
+[Camera] FINE ISSUED at 11:08:53 - No helmet detected
+[Camera] Frame 20: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 20: frame_state=violation, checking fine (elapsed: 7.4s)
+[Camera] FINE ISSUED at 11:09:01 - No helmet detected
+[Camera] FINE ISSUED at 11:09:06 - No helmet detected
+[Camera] FINE ISSUED at 11:09:12 - No helmet detected
+[Camera] FINE ISSUED at 11:09:23 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 30: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 30: frame_state=violation, checking fine (elapsed: 31.2s)
+[Camera] FINE ISSUED at 11:09:37 - No helmet detected
+[Camera] FINE ISSUED at 11:09:39 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 11:10:14 - No helmet detected
+[Camera] FINE ISSUED at 11:10:21 - No helmet detected
+[Camera] FINE ISSUED at 11:10:28 - No helmet detected
+[Camera] Frame 10: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 11:10:35 - No helmet detected
+[Camera] FINE ISSUED at 11:10:44 - No helmet detected
+[Camera] Frame 20: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 11:10:57 - No helmet detected
+[Camera] FINE ISSUED at 00:35:16 - No helmet detected
+[Camera] Frame 10: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:53:29 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:53:56 - No helmet detected
+[Camera] Frame 50: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 60: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 70: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 80: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 90: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 100: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 110: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 120: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 130: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 150: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 160: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 170: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 180: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 190: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 200: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 210: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 220: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 230: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 240: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 250: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 260: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 270: helmet_count=3, non_helmet_count=2, frame_state=safe
+[Camera] Frame 280: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] Frame 290: helmet_count=3, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 17:57:17 - No helmet detected
+[Camera] Frame 300: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 310: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 320: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 330: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 340: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 350: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 360: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 370: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 380: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 390: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 400: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 410: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 420: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 430: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 440: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 450: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 460: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 470: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 480: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 490: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 500: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 510: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 520: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 530: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 540: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 550: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 560: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 570: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 580: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 590: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 600: helmet_count=3, non_helmet_count=2, frame_state=safe
+[Camera] Frame 610: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 620: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] Frame 630: helmet_count=4, non_helmet_count=0, frame_state=safe
+[Camera] Frame 640: helmet_count=4, non_helmet_count=1, frame_state=safe
+[Camera] Frame 650: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 660: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 670: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] Frame 680: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 690: helmet_count=4, non_helmet_count=0, frame_state=safe
+[Camera] Frame 700: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 710: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 720: helmet_count=4, non_helmet_count=0, frame_state=safe
+[Camera] Frame 730: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 740: helmet_count=4, non_helmet_count=1, frame_state=safe
+[Camera] Frame 750: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 760: helmet_count=4, non_helmet_count=0, frame_state=safe
+[Camera] Frame 10: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 20: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 18:04:00 - No helmet detected
+[Camera] Frame 30: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 18:04:31 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 50: helmet_count=3, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:04:54 - No helmet detected
+[Camera] Frame 60: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 18:05:00 - No helmet detected
+[Camera] Frame 90: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 100: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 18:05:15 - No helmet detected
+[Camera] Frame 120: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 130: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:05:28 - No helmet detected
+[Camera] Frame 150: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 160: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:05:38 - No helmet detected
+[Camera] Frame 170: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 180: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 190: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 200: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:05:55 - No helmet detected
+[Camera] Frame 210: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 220: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 230: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:06:10 - No helmet detected
+[Camera] Frame 240: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 250: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 18:06:18 - No helmet detected
+[Camera] Frame 260: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 260: frame_state=violation, checking fine (elapsed: 1.9s)
+[Camera] Frame 270: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 270: frame_state=violation, checking fine (elapsed: 6.6s)
+[Camera] FINE ISSUED at 18:06:25 - No helmet detected
+[Camera] Frame 280: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 280: frame_state=violation, checking fine (elapsed: 4.2s)
+[Camera] FINE ISSUED at 18:06:30 - No helmet detected
+[Camera] Frame 290: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 290: frame_state=violation, checking fine (elapsed: 3.1s)
+[Camera] FINE ISSUED at 18:06:36 - No helmet detected
+[Camera] Frame 300: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 300: frame_state=violation, checking fine (elapsed: 2.7s)
+[Camera] FINE ISSUED at 18:06:41 - No helmet detected
+[Camera] Frame 310: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:06:46 - No helmet detected
+[Camera] Frame 320: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 330: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:06:53 - No helmet detected
+[Camera] Frame 340: helmet_count=4, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:06:58 - No helmet detected
+[Camera] Frame 350: helmet_count=4, non_helmet_count=1, frame_state=safe
+[Camera] Frame 360: helmet_count=4, non_helmet_count=2, frame_state=safe
+[Camera] Frame 370: helmet_count=4, non_helmet_count=2, frame_state=safe
+[Camera] Frame 380: helmet_count=3, non_helmet_count=1, frame_state=safe
+[Camera] Frame 390: helmet_count=2, non_helmet_count=0, frame_state=safe
+[Camera] Frame 400: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 410: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 420: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 18:07:33 - No helmet detected
+[Camera] Frame 430: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 430: frame_state=violation, checking fine (elapsed: 2.2s)
+[Camera] FINE ISSUED at 18:07:38 - No helmet detected
+[Camera] Frame 440: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 450: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 460: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 470: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 480: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 490: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 500: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:39:01 - No helmet detected
+[Camera] Frame 10: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 10: frame_state=violation, checking fine (elapsed: 9.0s)
+[Camera] FINE ISSUED at 17:39:10 - No helmet detected
+[Camera] Frame 20: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 17:39:43 - No helmet detected
+[Camera] Frame 40: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 17:39:58 - No helmet detected
+[Camera] Frame 50: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 17:40:10 - No helmet detected
+[Camera] Frame 60: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 80: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 80: frame_state=violation, checking fine (elapsed: 38.0s)
+[Camera] FINE ISSUED at 17:40:48 - No helmet detected
+[Camera] FINE ISSUED at 17:40:56 - No helmet detected
+[Camera] Frame 90: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 90: frame_state=violation, checking fine (elapsed: 5.4s)
+[Camera] FINE ISSUED at 17:41:01 - No helmet detected
+[Camera] Frame 100: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:41:19 - No helmet detected
+[Camera] FINE ISSUED at 17:41:25 - No helmet detected
+[Camera] Frame 110: helmet_count=2, non_helmet_count=4, frame_state=safe
+[Camera] Frame 120: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] Frame 130: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 140: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 17:42:12 - No helmet detected
+[Camera] Frame 150: helmet_count=1, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 17:42:19 - No helmet detected
+[Camera] FINE ISSUED at 17:42:24 - No helmet detected
+[Camera] Frame 160: helmet_count=0, non_helmet_count=7, frame_state=violation
+[Camera] Frame 160: frame_state=violation, checking fine (elapsed: 1.0s)
+[Camera] Frame 170: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 170: frame_state=violation, checking fine (elapsed: 10.9s)
+[Camera] FINE ISSUED at 17:42:35 - No helmet detected
+[Camera] FINE ISSUED at 17:42:40 - No helmet detected
+[Camera] Frame 180: helmet_count=1, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 17:42:48 - No helmet detected
+[Camera] FINE ISSUED at 17:42:54 - No helmet detected
+[Camera] Frame 190: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 190: frame_state=violation, checking fine (elapsed: 1.0s)
+[Camera] Frame 200: helmet_count=3, non_helmet_count=5, frame_state=safe
+[Camera] Frame 210: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 17:43:23 - No helmet detected
+[Camera] Frame 220: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 230: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 240: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:43:48 - No helmet detected
+[Camera] Frame 250: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] Frame 260: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] Frame 270: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 280: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 17:44:43 - No helmet detected
+[Camera] FINE ISSUED at 17:44:50 - No helmet detected
+[Camera] Frame 10: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 17:44:57 - No helmet detected
+[Camera] FINE ISSUED at 17:45:02 - No helmet detected
+[Camera] Frame 20: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 17:45:17 - No helmet detected
+[Camera] Frame 30: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 40: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 60: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 17:46:22 - No helmet detected
+[Camera] Frame 80: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 17:46:37 - No helmet detected
+[Camera] Frame 90: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 17:46:49 - No helmet detected
+[Camera] FINE ISSUED at 17:46:55 - No helmet detected
+[Camera] Frame 100: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 100: frame_state=violation, checking fine (elapsed: 5.8s)
+[Camera] FINE ISSUED at 17:47:00 - No helmet detected
+[Camera] FINE ISSUED at 17:47:06 - No helmet detected
+[Camera] Frame 110: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:15:29 - No helmet detected
+[Camera] FINE ISSUED at 18:15:35 - No helmet detected
+[Camera] Frame 10: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 20: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:16:04 - No helmet detected
+[Camera] Frame 40: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 50: helmet_count=2, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 18:16:23 - No helmet detected
+[Camera] Frame 60: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 60: frame_state=violation, checking fine (elapsed: 1.0s)
+[Camera] Frame 70: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:16:36 - No helmet detected
+[Camera] Frame 80: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 90: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 100: helmet_count=1, non_helmet_count=5, frame_state=safe
+[Camera] Frame 110: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 120: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] Frame 130: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 150: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 160: helmet_count=2, non_helmet_count=5, frame_state=safe
+[Camera] Frame 170: helmet_count=3, non_helmet_count=3, frame_state=safe
+[Camera] Frame 180: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 190: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 18:18:20 - No helmet detected
+[Camera] Frame 200: helmet_count=2, non_helmet_count=5, frame_state=safe
+[Camera] Frame 210: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 18:18:37 - No helmet detected
+[Camera] Frame 220: helmet_count=1, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 18:18:49 - No helmet detected
+[Camera] Frame 230: helmet_count=3, non_helmet_count=3, frame_state=safe
+[Camera] Frame 240: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 18:19:09 - No helmet detected
+[Camera] Frame 250: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:19:14 - No helmet detected
+[Camera] FINE ISSUED at 18:19:20 - No helmet detected
+[Camera] Frame 260: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 260: frame_state=violation, checking fine (elapsed: 2.0s)
+[Camera] FINE ISSUED at 18:19:27 - No helmet detected
+[Camera] Frame 270: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:19:32 - No helmet detected
+[Camera] FINE ISSUED at 18:19:38 - No helmet detected
+[Camera] Frame 280: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 280: frame_state=violation, checking fine (elapsed: 2.7s)
+[Camera] FINE ISSUED at 18:19:43 - No helmet detected
+[Camera] FINE ISSUED at 18:19:48 - No helmet detected
+[Camera] Frame 290: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:19:54 - No helmet detected
+[Camera] Frame 300: helmet_count=0, non_helmet_count=5, frame_state=violation
+[Camera] Frame 300: frame_state=violation, checking fine (elapsed: 4.7s)
+[Camera] FINE ISSUED at 18:19:59 - No helmet detected
+[Camera] FINE ISSUED at 18:20:06 - No helmet detected
+[Camera] Frame 310: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 310: frame_state=violation, checking fine (elapsed: 1.8s)
+[Camera] FINE ISSUED at 18:20:11 - No helmet detected
+[Camera] FINE ISSUED at 18:20:16 - No helmet detected
+[Camera] Frame 320: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 18:20:25 - No helmet detected
+[Camera] FINE ISSUED at 18:20:31 - No helmet detected
+[Camera] Frame 330: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 330: frame_state=violation, checking fine (elapsed: 2.1s)
+[Camera] FINE ISSUED at 18:20:36 - No helmet detected
+[Camera] Frame 340: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 340: frame_state=violation, checking fine (elapsed: 6.8s)
+[Camera] FINE ISSUED at 18:20:43 - No helmet detected
+[Camera] FINE ISSUED at 18:20:49 - No helmet detected
+[Camera] Frame 350: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:20:55 - No helmet detected
+[Camera] Frame 360: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 18:21:04 - No helmet detected
+[Camera] Frame 370: helmet_count=2, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 18:21:14 - No helmet detected
+[Camera] Frame 380: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 380: frame_state=violation, checking fine (elapsed: 7.7s)
+[Camera] FINE ISSUED at 18:21:22 - No helmet detected
+[Camera] FINE ISSUED at 18:21:28 - No helmet detected
+[Camera] Frame 390: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 390: frame_state=violation, checking fine (elapsed: 3.9s)
+[Camera] FINE ISSUED at 18:21:33 - No helmet detected
+[Camera] FINE ISSUED at 18:21:38 - No helmet detected
+[Camera] Frame 400: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 400: frame_state=violation, checking fine (elapsed: 4.1s)
+[Camera] FINE ISSUED at 18:21:43 - No helmet detected
+[Camera] FINE ISSUED at 18:21:48 - No helmet detected
+[Camera] Frame 410: helmet_count=1, non_helmet_count=6, frame_state=safe
+[Camera] FINE ISSUED at 18:21:53 - No helmet detected
+[Camera] FINE ISSUED at 18:21:59 - No helmet detected
+[Camera] Frame 420: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 420: frame_state=violation, checking fine (elapsed: 3.1s)
+[Camera] FINE ISSUED at 18:22:05 - No helmet detected
+[Camera] FINE ISSUED at 18:22:11 - No helmet detected
+[Camera] Frame 430: helmet_count=1, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 18:22:16 - No helmet detected
+[Camera] Frame 440: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:22:24 - No helmet detected
+[Camera] FINE ISSUED at 18:22:29 - No helmet detected
+[Camera] Frame 450: helmet_count=0, non_helmet_count=5, frame_state=violation
+[Camera] Frame 450: frame_state=violation, checking fine (elapsed: 4.0s)
+[Camera] FINE ISSUED at 18:22:34 - No helmet detected
+[Camera] FINE ISSUED at 18:22:39 - No helmet detected
+[Camera] Frame 460: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 460: frame_state=violation, checking fine (elapsed: 3.0s)
+[Camera] FINE ISSUED at 18:22:45 - No helmet detected
+[Camera] FINE ISSUED at 18:22:51 - No helmet detected
+[Camera] Frame 470: helmet_count=0, non_helmet_count=6, frame_state=violation
+[Camera] Frame 470: frame_state=violation, checking fine (elapsed: 1.2s)
+[Camera] FINE ISSUED at 18:22:57 - No helmet detected
+[Camera] Frame 480: helmet_count=3, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:23:04 - No helmet detected
+[Camera] FINE ISSUED at 18:23:10 - No helmet detected
+[Camera] Frame 490: helmet_count=0, non_helmet_count=5, frame_state=violation
+[Camera] Frame 490: frame_state=violation, checking fine (elapsed: 2.2s)
+[Camera] FINE ISSUED at 18:23:15 - No helmet detected
+[Camera] FINE ISSUED at 18:23:20 - No helmet detected
+[Camera] Frame 500: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:23:27 - No helmet detected
+[Camera] Frame 510: helmet_count=2, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 18:23:40 - No helmet detected
+[Camera] Frame 520: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 520: frame_state=violation, checking fine (elapsed: 2.1s)
+[Camera] FINE ISSUED at 18:23:45 - No helmet detected
+[Camera] Frame 530: helmet_count=0, non_helmet_count=5, frame_state=violation
+[Camera] Frame 530: frame_state=violation, checking fine (elapsed: 5.9s)
+[Camera] FINE ISSUED at 18:23:51 - No helmet detected
+[Camera] FINE ISSUED at 18:23:57 - No helmet detected
+[Camera] Frame 540: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 540: frame_state=violation, checking fine (elapsed: 4.8s)
+[Camera] FINE ISSUED at 18:24:03 - No helmet detected
+[Camera] FINE ISSUED at 18:24:08 - No helmet detected
+[Camera] Frame 550: helmet_count=0, non_helmet_count=5, frame_state=violation
+[Camera] Frame 550: frame_state=violation, checking fine (elapsed: 3.0s)
+[Camera] FINE ISSUED at 18:24:14 - No helmet detected
+[Camera] FINE ISSUED at 18:24:19 - No helmet detected
+[Camera] Frame 560: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 560: frame_state=violation, checking fine (elapsed: 2.1s)
+[Camera] FINE ISSUED at 18:24:25 - No helmet detected
+[Camera] FINE ISSUED at 19:29:43 - No helmet detected
+[Camera] Frame 20: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 20: frame_state=violation, checking fine (elapsed: 7.1s)
+[Camera] FINE ISSUED at 19:29:50 - No helmet detected
+[Camera] FINE ISSUED at 19:30:01 - No helmet detected
+[Camera] FINE ISSUED at 19:30:22 - No helmet detected
+[Camera] FINE ISSUED at 16:54:27 - No helmet detected
+[Camera] FINE ISSUED at 16:54:36 - No helmet detected
+[Camera] FINE ISSUED at 16:54:43 - No helmet detected
+[Camera] Frame 10: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 16:54:50 - No helmet detected
+[Camera] Frame 20: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 16:55:43 - No helmet detected
+[Camera] FINE ISSUED at 16:55:50 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 16:56:23 - No helmet detected
+[Camera] Frame 60: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 70: helmet_count=2, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 16:57:12 - No helmet detected
+[Camera] Frame 80: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 16:57:17 - No helmet detected
+[Camera] FINE ISSUED at 16:57:22 - No helmet detected
+[Camera] FINE ISSUED at 16:57:29 - No helmet detected
+[Camera] Frame 90: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 90: frame_state=violation, checking fine (elapsed: 1.9s)
+[Camera] Frame 100: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 110: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 10:45:04 - No helmet detected
+[Camera] Frame 10: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 10: frame_state=violation, checking fine (elapsed: 52.4s)
+[Camera] FINE ISSUED at 10:45:56 - No helmet detected
+[Camera] FINE ISSUED at 10:46:12 - No helmet detected
+[Camera] FINE ISSUED at 10:46:18 - No helmet detected
+[Camera] Frame 20: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 30: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 10:46:58 - No helmet detected
+[Camera] Frame 40: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 40: frame_state=violation, checking fine (elapsed: 2.4s)
+[Camera] FINE ISSUED at 10:47:04 - No helmet detected
+[Camera] Frame 50: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 50: frame_state=violation, checking fine (elapsed: 1.3s)
+[Camera] Frame 60: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 10:47:11 - No helmet detected
+[Camera] Frame 70: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 10:47:16 - No helmet detected
+[Camera] Frame 80: helmet_count=2, non_helmet_count=2, frame_state=safe
+[Camera] Frame 90: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 10:47:23 - No helmet detected
+[Camera] Frame 100: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 110: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] Frame 120: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 130: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] Frame 140: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 150: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] Frame 160: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] Frame 170: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 10:49:01 - No helmet detected
+[Camera] FINE ISSUED at 10:49:06 - No helmet detected
+[Camera] FINE ISSUED at 10:49:11 - No helmet detected
+[Camera] FINE ISSUED at 10:49:18 - No helmet detected
+[Camera] Frame 180: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 180: frame_state=violation, checking fine (elapsed: 5.2s)
+[Camera] FINE ISSUED at 10:49:24 - No helmet detected
+[Camera] FINE ISSUED at 10:49:33 - No helmet detected
+[Camera] FINE ISSUED at 10:49:40 - No helmet detected
+[Camera] Frame 190: helmet_count=1, non_helmet_count=2, frame_state=safe
+[Camera] FINE ISSUED at 10:49:49 - No helmet detected
+[Camera] Frame 200: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 200: frame_state=violation, checking fine (elapsed: 2.1s)
+[Camera] FINE ISSUED at 10:49:54 - No helmet detected
+[Camera] Frame 210: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 210: frame_state=violation, checking fine (elapsed: 0.9s)
+[Camera] Frame 220: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 220: frame_state=violation, checking fine (elapsed: 8.4s)
+[Camera] FINE ISSUED at 10:50:02 - No helmet detected
+[Camera] FINE ISSUED at 10:50:15 - No helmet detected
+[Camera] FINE ISSUED at 10:50:20 - No helmet detected
+[Camera] Frame 230: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 10:50:26 - No helmet detected
+[Camera] FINE ISSUED at 10:50:32 - No helmet detected
+[Camera] Frame 240: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 240: frame_state=violation, checking fine (elapsed: 6.0s)
+[Camera] FINE ISSUED at 10:50:38 - No helmet detected
+[Camera] Frame 250: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 10:50:47 - No helmet detected
+[Camera] FINE ISSUED at 10:50:53 - No helmet detected
+[Camera] Frame 270: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 10:50:59 - No helmet detected
+[Camera] Frame 280: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 280: frame_state=violation, checking fine (elapsed: 0.4s)
+[Camera] Frame 290: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 290: frame_state=violation, checking fine (elapsed: 4.7s)
+[Camera] FINE ISSUED at 10:51:04 - No helmet detected
+[Camera] Frame 300: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 300: frame_state=violation, checking fine (elapsed: 4.0s)
+[Camera] FINE ISSUED at 10:51:09 - No helmet detected
+[Camera] Frame 310: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 310: frame_state=violation, checking fine (elapsed: 2.9s)
+[Camera] FINE ISSUED at 10:51:14 - No helmet detected
+[Camera] Frame 320: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 320: frame_state=violation, checking fine (elapsed: 2.2s)
+[Camera] FINE ISSUED at 10:51:19 - No helmet detected
+[Camera] Frame 330: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 330: frame_state=violation, checking fine (elapsed: 0.8s)
+[Camera] Frame 340: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 340: frame_state=violation, checking fine (elapsed: 4.6s)
+[Camera] FINE ISSUED at 10:51:25 - No helmet detected
+[Camera] Frame 350: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 350: frame_state=violation, checking fine (elapsed: 2.7s)
+[Camera] FINE ISSUED at 10:51:30 - No helmet detected
+[Camera] Frame 360: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 360: frame_state=violation, checking fine (elapsed: 1.1s)
+[Camera] Frame 370: helmet_count=3, non_helmet_count=5, frame_state=safe
+[Camera] FINE ISSUED at 10:51:37 - No helmet detected
+[Camera] Frame 380: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 380: frame_state=violation, checking fine (elapsed: 1.1s)
+[Camera] Frame 390: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 390: frame_state=violation, checking fine (elapsed: 4.5s)
+[Camera] FINE ISSUED at 10:51:42 - No helmet detected
+[Camera] Frame 400: helmet_count=0, non_helmet_count=4, frame_state=violation
+[Camera] Frame 400: frame_state=violation, checking fine (elapsed: 2.7s)
+[Camera] Frame 410: helmet_count=0, non_helmet_count=3, frame_state=violation
+[Camera] Frame 410: frame_state=violation, checking fine (elapsed: 7.4s)
+[Camera] FINE ISSUED at 10:51:50 - No helmet detected
+[Camera] FINE ISSUED at 10:52:02 - No helmet detected
+[Camera] FINE ISSUED at 10:52:08 - No helmet detected
+[Camera] Frame 420: helmet_count=0, non_helmet_count=2, frame_state=violation
+[Camera] Frame 420: frame_state=violation, checking fine (elapsed: 1.4s)
+[Camera] Frame 430: helmet_count=1, non_helmet_count=4, frame_state=safe
+[Camera] FINE ISSUED at 10:52:16 - No helmet detected
+[Camera] Frame 440: helmet_count=1, non_helmet_count=3, frame_state=safe
+[Camera] FINE ISSUED at 10:54:13 - No helmet detected
+[Camera] FINE ISSUED at 10:54:21 - No helmet detected
+[Camera] FINE ISSUED at 10:54:27 - No helmet detected
+[Camera] Frame 10: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] FINE ISSUED at 11:13:20 - No helmet detected
+[Camera] Frame 20: helmet_count=3, non_helmet_count=0, frame_state=safe
+[Camera] Frame 30: helmet_count=0, non_helmet_count=1, frame_state=violation
+[Camera] Frame 30: frame_state=violation, checking fine (elapsed: 40.2s)
+[Camera] FINE ISSUED at 11:14:00 - No helmet detected
+[Camera] Frame 40: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 50: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 11:15:04 - No helmet detected
+[Camera] Frame 60: helmet_count=1, non_helmet_count=0, frame_state=safe
+[Camera] Frame 70: helmet_count=1, non_helmet_count=1, frame_state=safe
+[Camera] FINE ISSUED at 11:15:43 - No helmet detected
+[Camera] Frame 80: helmet_count=1, non_helmet_count=1, frame_state=safe

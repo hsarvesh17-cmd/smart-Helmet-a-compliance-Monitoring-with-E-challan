@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helmet Detection System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container-fluid vh-100 overflow-hidden">
+        <header class="d-flex justify-content-between align-items-center py-3">
+            <div class="d-flex align-items-center gap-3">
+                <div class="logo-icon">
+                    <i class="fas fa-helmet-safety"></i>
+                </div>
+                <div>
+                    <h1 class="mb-0 fw-bold">Helmet Detection</h1>
+                    <p class="mb-0 text-muted">AI-Powered Safety Monitoring</p>
+                </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Live</span>
+                </div>
+                <div class="user-profile d-flex align-items-center gap-2 px-3 py-2 rounded-pill" style="background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(99, 102, 241, 0.2);">
+                    <i class="fas fa-user-circle" style="color: #6366f1;"></i>
+                    <span style="color: #f8fafc; font-size: 0.875rem; font-weight: 500;">{{ username }}</span>
+                </div>
+                <button class="btn btn-outline-light btn-sm" onclick="resetFines()" title="Reset Statistics">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+                <a href="{{ url_for('logout') }}" class="btn btn-outline-danger btn-sm" title="Logout from system">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </header>
+
+        <div class="row g-4 h-75">
+            <!-- LEFT - Stats -->
+            <div class="col-lg-3">
+                <div class="stats-container">
+                    <h5 class="mb-4"><i class="fas fa-chart-line me-2"></i>Statistics</h5>
+                    
+                    <div class="stat-card stat-card-primary">
+                        <div class="stat-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                        <div class="stat-content">
+                            <h3 class="mb-0" id="totalFines">{{ stats.total_fines }}</h3>
+                            <p class="mb-0">Total Fines</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card stat-card-success">
+                        <div class="stat-icon"><i class="fas fa-helmet-safety"></i></div>
+                        <div class="stat-content">
+                            <h3 class="mb-0" id="helmetDetections">{{ stats.helmet_detections }}</h3>
+                            <p class="mb-0">Safe Detections</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card stat-card-danger">
+                        <div class="stat-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                        <div class="stat-content">
+                            <h3 class="mb-0" id="violations">{{ stats.violations }}</h3>
+                            <p class="mb-0">Violations</p>
+                        </div>
+                    </div>
+
+                    <!-- Manual Fine Button -->
+                    <button class="btn btn-danger w-100 mt-3" onclick="issueFine()">
+                        <i class="fas fa-gavel me-2"></i>Issue Fine Now
+                    </button>
+
+                    <div class="status-badge" id="currentStatus">
+                        <div class="badge-safe" id="safeBadge">
+                            <i class="fas fa-check-circle"></i><span>SAFE</span>
+                        </div>
+                        <div class="badge-violation d-none" id="violationBadge">
+                            <i class="fas fa-exclamation-circle"></i><span>VIOLATION</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CENTER - Video -->
+            <div class="col-lg-6">
+                <div class="video-container">
+                    <div class="video-header">
+                        <span><i class="fas fa-video me-2"></i>Live Camera Feed</span>
+                        <span class="badge bg-danger" id="fineAlert" style="display: none;">
+                            <i class="fas fa-bell"></i> Fine Issued
+                        </span>
+                    </div>
+                    <div class="video-wrapper">
+                        <div style="position: relative; width: 100%; height: 100%;">
+                            <img id="videoFeed" src="/video" style="width: 100%; height: 100%; background: #111; border-radius: 16px; position: relative; z-index: 1;" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT - Fines -->
+            <div class="col-lg-3">
+                <div class="fines-container">
+                    <div class="fines-header">
+                        <h5 class="mb-0"><i class="fas fa-history me-2"></i>Fine History</h5>
+                        <span class="badge bg-secondary" id="fineCount">{{ fines|length }}</span>
+                    </div>
+                    <div class="fines-list" id="finesList">
+                        {% for fine in fines|reverse %}
+                        <div class="fine-item">
+                            <div class="fine-icon"><i class="fas fa-exclamation-circle"></i></div>
+                            <div class="fine-details">
+                                <p class="mb-0 fw-bold">{{ fine.type }}</p>
+                                <p class="mb-0 text-muted small">{{ fine.timestamp }}</p>
+                            </div>
+                            <div class="fine-badge"><span class="badge bg-danger">FINE</span></div>
+                        </div>
+                        {% endfor %}
+                        {% if fines|length == 0 %}
+                        <div class="text-center text-muted py-4">
+                            <i class="fas fa-check-circle fa-3x mb-3"></i>
+                            <p>No violations recorded</p>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // MJPEG streaming: no webcam JS needed, just use <img src="/video">
+        let lastFineCount = {{ fines|length }};
+        function fetchFines() { 
+            fetch('/fines')
+                .then(res => res.json())
+                .then(data => {
+                    if (data.error) return;
+                    
+                    document.getElementById('totalFines').textContent = data.stats.total_fines;
+                    document.getElementById('helmetDetections').textContent = data.stats.helmet_detections;
+                    document.getElementById('violations').textContent = data.stats.violations;
+                    document.getElementById('fineCount').textContent = data.fines.length;
+                    
+                    if (data.fines.length > lastFineCount) {
+                        updateFineList(data.fines);
+                        lastFineCount = data.fines.length;
+                        showViolationBadge();
+                    }
+                    
+                    updateStatus(data.stats);
+                })
+                .catch(err => console.error('Error:', err));
+        }
+        
+        function updateFineList(fines) {
+            const finesList = document.getElementById('finesList');
+            let html = '';
+            [...fines].reverse().forEach(fine => {
+                html += `
+                <div class="fine-item">
+                    <div class="fine-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="fine-details">
+                        <p class="mb-0 fw-bold">${fine.type}</p>
+                        <p class="mb-0 text-muted small">${fine.timestamp}</p>
+                    </div>
+                    <div class="fine-badge"><span class="badge bg-danger">FINE</span></div>
+                </div>`;
+            });
+            if (fines.length === 0) {
+                html = `<div class="text-center text-muted py-4"><i class="fas fa-check-circle fa-3x mb-3"></i><p>No violations recorded</p></div>`;
+            }
+            finesList.innerHTML = html;
+        }
+        
+        function updateStatus(stats) {
+            const safeBadge = document.getElementById('safeBadge');
+            const violationBadge = document.getElementById('violationBadge');
+            if (stats.violations > 0) {
+                safeBadge.classList.add('d-none');
+                violationBadge.classList.remove('d-none');
+            } else {
+                violationBadge.classList.add('d-none');
+                safeBadge.classList.remove('d-none');
+            }
+        }
+        
+        function showViolationBadge() {
+            const violationBadge = document.getElementById('violationBadge');
+            const fineAlert = document.getElementById('fineAlert');
+            violationBadge.classList.remove('d-none');
+            document.getElementById('safeBadge').classList.add('d-none');
+            fineAlert.style.display = 'block';
+            setTimeout(() => { fineAlert.style.display = 'none'; }, 3000);
+        }
+        
+        function issueFine() {
+            if (confirm('Are you sure you want to issue a fine?')) {
+                fetch('/issue_fine', { method: 'POST' })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.success) {
+                            fetchFines();
+                            alert('Fine issued successfully!');
+                        } else {
+                            alert(data.message);
+                        }
+                    })
+                    .catch(err => console.error('Error:', err));
+            }
+        }
+        
+        function resetFines() {
+            if (confirm('Are you sure you want to reset all fines?')) {
+                fetch('/reset', { method: 'POST' })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.success) {
+                            lastFineCount = 0;
+                            fetchFines();
+                        }
+                    })
+                    .catch(err => console.error('Error:', err));
+            }
+        }
+        
+        // Auto-refresh every 3 seconds
+        fetchFines();
+        setInterval(fetchFines, 3000);
+    </script>
+</body>
+</html>
